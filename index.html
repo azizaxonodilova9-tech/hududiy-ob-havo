@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hududiy ob-havo | Azizaxon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="christmas-decor">
+        <div class="garland">🎄 ✨ 🎄 ✨ 🎄 ✨ 🎄</div>
+        <div class="christmas-greeting">🎅 Yangi yil muborak! 🎁</div>
+    </div>
+
+    <header class="header">
+        <div class="logo">🌤️ Ob-havo</div>
+        <div class="date-time">
+            <span id="date">Sana yuklanmoqda...</span>
+            <span id="clock">00:00:00</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="search-section">
+            <h1>Hududingiz ob-havosini biling</h1>
+            <p>O‘zbekiston hududlari uchun ob-havo ma'lumotlari</p>
+            <div class="search-box">
+                <input type="text" id="searchRegion" placeholder="Hudud nomini yozing...">
+                <select id="region">
+                    <option value="tashkent">Toshkent</option>
+                    <option value="andijan">Andijon</option>
+                    <option value="samarkand">Samarqand</option>
+                    <option value="bukhara">Buxoro</option>
+                    <option value="namangan">Namangan</option>
+                    <option value="fergana">Farg‘ona</option>
+                    <option value="nukus">Nukus</option>
+                    <option value="qarshi">Qarshi</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="weather-card">
+            <h2 id="city">Toshkent</h2>
+            <div class="weather-icon" id="icon">🌤️</div>
+            <div class="temperature"><span id="temperature">--</span>°C</div>
+            <p id="description">Ob-havo ma'lumoti yuklanmoqda...</p>
+            <div class="weather-details">
+                <div class="detail-box">
+                    <span>💧</span><p>Namlik</p><strong id="humidity">--%</strong>
+                </div>
+                <div class="detail-box">
+                    <span>💨</span><p>Shamol</p><strong id="wind">-- km/soat</strong>
+                </div>
+                <div class="detail-box">
+                    <span>🌡️</span><p>Holat</p><strong id="status">Yuklanmoqda</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="hourly-section">
+            <h2>🕒 Soatlik ob-havo</h2>
+            <div id="hourly" class="hourly-container">Soatlik ma'lumotlar yuklanmoqda...</div>
+        </section>
+
+        <section class="forecast-section">
+            <h2>📅 7 kunlik ob-havo prognozi</h2>
+            <div id="forecast" class="forecast-container">Prognoz yuklanmoqda...</div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Hududiy ob-havo | Odilova Azizaxon Yorqinboy qizi</p>
+        <p>Ob-havo ma'lumotlari Open-Meteo orqali olinadi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
